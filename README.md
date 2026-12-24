@@ -9,3 +9,6 @@ Açık kaynaklardaki verileri kullanarak yeni bağlantıları analiz ederek gün
 - `data/`: veriler
 - `scripts/`: betiklerin klasörü
 - `results/`: sonuç klasörü
+## İlerleme
+- Faz 0: Kurulum tamamlandı.
+- VS Code kuruldu.
